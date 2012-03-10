@@ -51,7 +51,9 @@ droptransfer mode makes dropped items automatically go to a designated chest.<br
 **/lwc flag**<br />
 Usable flags:<br />
 Redstone: If "on", redstone can open doors.<br />
+Alias : **/credstone on** or **/credstone off**<br />
 Example : /lwc flag Redstone on<br />
+
 
 **/lwc menu**<br />
 The basic version of the menu displays basic commands like /cprivate and /cinfo. The advanced version lets you see more info and detailed commands.<br />
