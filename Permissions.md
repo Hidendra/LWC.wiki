@@ -31,3 +31,38 @@
 		</td>
 	</tr>
 </table>
+
+## lwc.protect
+A note on lwc.protect, it is basically the same as giving the following permission nodes, if you wished to fine tune what is given:
+<table>
+	<tr> <td> lwc.create.* </td> </tr>
+	<tr> <td> lwc.modify </td> </tr>
+	<tr> <td> lwc.unlock </td> </tr>
+	<tr> <td> lwc.info </td> </tr>
+	<tr> <td> lwc.remove </td> </tr>
+	<tr> <td> lwc.flag.* </td> </tr>
+</table>
+
+## Advanced permissions
+
+<table>
+	<tr>
+		<th> Node </th>
+		<th> Description </th>
+	</tr>
+
+	<tr>
+		<td> lwc.admin.remove </td>
+		<td>
+			Allows the player to remove any protection using <code>/remove</code> or simply destroying the block normally.
+		</td>
+	</tr>
+	
+	<tr>
+		<td> lwc.admin.<code>command</code> </td>
+		<td>
+			Aside from <code>lwc.admin.remove</code>, any other lwc.admin permission only gives the command from <code>/lwc admin</code>. <br/>
+			For example, `lwc.admin.cleanup` will give the player access to just <code>/lwc admin cleanup</code>
+		</td>
+	</tr>
+</table>
