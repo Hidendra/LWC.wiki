@@ -14,6 +14,15 @@
 				<li>Setting non-Admin flags and modes</li>
 				<li>Unlock password-protected chests</li>
 			</ul>
+			This permission node is also effectively the same as the following permission nodes combined:
+			<ul>
+				<li>lwc.create.*</li>
+				<li>lwc.modify</li>
+				<li>lwc.unlock</li>
+				<li>lwc.info</li>
+				<li>lwc.remove</li>
+				<li>lwc.flag.*</li>
+			</ul>
 		</td>
 	</tr>
 
@@ -30,17 +39,6 @@
 			Gives the player <b>absolute</b> access to LWC. It gives them <b>destructive</b> powers along with the ability to view <b>and remove</b> any protection at will. The player can essentially <b>delete every protection</b> if they are not careful with one command. They also have access to any command under <code>/lwc admin</code>
 		</td>
 	</tr>
-</table>
-
-## lwc.protect
-A note on lwc.protect, it is basically the same as giving the following permission nodes, if you wished to fine tune what is given:
-<table>
-	<tr> <td> lwc.create.* </td> </tr>
-	<tr> <td> lwc.modify </td> </tr>
-	<tr> <td> lwc.unlock </td> </tr>
-	<tr> <td> lwc.info </td> </tr>
-	<tr> <td> lwc.remove </td> </tr>
-	<tr> <td> lwc.flag.* </td> </tr>
 </table>
 
 ## Advanced permissions
