@@ -1,4 +1,4 @@
 To be fixed more!
 
-* [Permissions](Permissions)
-* [Commands](Commands)
+* [Permissions](wiki/Permissions)
+* [Commands](wiki/Commands)
