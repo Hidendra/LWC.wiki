@@ -25,7 +25,7 @@
 
 ## database
 * adapter: (default: sqlite) Which database type you want to use.
-* path: (def****ault: plugins/LWC/lwc.db) Path to that database.
+* path: (default: plugins/LWC/lwc.db) Path to that database.
 * host: (default: localhost) The address of the host the database is on.
 * database: (default: lwc) The name of the database.
 * username: (default: '') The username LWC uses to connect to the database.
