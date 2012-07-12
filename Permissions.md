@@ -39,6 +39,13 @@
 			Gives the player <b>absolute</b> access to LWC. It gives them <b>destructive</b> powers along with the ability to view <b>and remove</b> any protection at will. The player can essentially <b>delete every protection</b> if they are not careful with one command. They also have access to any command under <code>/lwc admin</code>
 		</td>
 	</tr>
+	
+	<tr>
+		<td> lwc.shownotices </td>
+		<td>
+			Shows protection notices to the player. For example, when they click on a protection they can access, they will see `Notice: This XXXX is protected by YYY`. This is mainly useful for administrative roles so that you know that a chest you opened is protected by LWC and who it is protected by.
+		</td>
+	</tr>
 </table>
 
 ## Advanced permissions
