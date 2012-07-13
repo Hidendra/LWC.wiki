@@ -1,4 +1,4 @@
-Modes in LWC are few and far between and serve very specific purposes. Like [[protection flags|Protection Flags]], they have an easy to use command schema. Typing `/cMDOE` or `/lwc mode MODE` will show you how to use a given mode if it exists.
+Modes in LWC are few and far between and serve very specific purposes. Like [[protection flags|Protection Flags]], they have an easy to use command schema. Typing `/cMODE` or `/lwc mode MODE` will show you how to use a given mode if it exists.
 
 All modes are given by default and can be disabled in either `core.yml` (modes section) or by removing the permission.
 
