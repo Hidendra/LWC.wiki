@@ -102,3 +102,5 @@ Finally, they can be removed just like any other group/player by prepending `-`
 # Further reading
 
 * **[[Permissions]]**
+* **[[Protection flags|Protection Flags]]**
+* **[[Player modes|Player Modes]]**
