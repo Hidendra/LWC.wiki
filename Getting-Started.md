@@ -57,7 +57,7 @@ Or a private protection, which you own:
 
 You'll probably notice this has an 'Access Control List' (or ACL for short) under it. This is covered more in the next section.
 
-If you're an OP or have `lwc.admin`, you'll usually see something like this (the extra info is just incase! It's never al lthat useful in practice)
+If you're an OP or have `lwc.admin`, you'll usually see something like this (the extra info is just incase! It's never all lthat useful in practice)
 
 <center> ![](http://puu.sh/I4XZ) </center>
 
@@ -98,3 +98,7 @@ Additionally, admins will show up in `/cinfo` as an admin.
 Finally, they can be removed just like any other group/player by prepending `-`
 
 <center> ![](http://puu.sh/I56H) -> ![](http://puu.sh/I56V) </center>
+
+# Further reading
+
+* **[[Permissions]]**
