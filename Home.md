@@ -9,7 +9,7 @@ LWC is a protection plugin for blocks such as chests, furnaces, doors, and any b
 
 ### Using LWC
 
-* **[[Getting started with LWC|Getting Started]]**
+* **[[Getting started|Getting Started]]**
 
 ### More
 
