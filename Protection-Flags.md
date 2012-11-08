@@ -4,7 +4,7 @@ Assigning a flag to a protection is done by either `/cFLAG on|off` or `/lwc flag
 
 When permissions are noted, these are given to players by default unless otherwise noted.
 
-There is no need to enable these flags in the configuration - they work right out of the box.
+There is no need to mess with any configuration to get these flags to work - they work right out of the box.
 
 ### Magnet
 
