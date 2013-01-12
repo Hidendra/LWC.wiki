@@ -8,12 +8,12 @@ LWC v5 is a completely rewrite of the previous version of LWC: v4. This new vers
 
 LWC v5 is significantly different than v4 so it is highly recommended that you peruse all links on this page. After you visit these links specific to you (converting & differences) you will want to view the other links to further find out what is new and what has changed or was removed.
 
-* **[[v5/Converting from LWC v4]]**
-* **[[v5/Differences from LWC v4]]**
+* **[[Converting from LWC v4|v5/Converting from LWC v4]]**
+* **[[Major differences from LWC v4|v5/Major differences from LWC v4]]**
 
 ### Index
 
-* **[[v5/Installation]]**
-* **[[v5/Getting Started]]**
-* **[[v5/Permissions]]**
-* **[[v5/Mixins (name TBD)]]** - Pluggable modules for LWC to enhance functionality not available by default
+* **[[Installation|v5/Installation]]**
+* **[[Getting Started|v5/Getting Started]]**
+* **[[Permissions|v5/Permissions]]**
+* **[[Mixins (name TBD)|v5/Mixins]]** - Pluggable modules for LWC to enhance functionality not available by default
