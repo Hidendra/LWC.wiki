@@ -2,7 +2,7 @@
 
 LWC was originally just a chest protection plugin for Minecraft. It is now a multipurpose block protection plugin that can protect many blocks if you allow it to (but by default is normally just chests, furnaces, doors, signs, and trap doors).
 
-LWC v5 is a completely rewrite of the previous version of LWC: v4. This new version of LWC is designed to be the last major version of LWC that will break everything (even though you can convert). LWC works on **Bukkit, Spout, Forge, and Canary**. LWC will work with *Workbench*, the Official Minecraft API once released.
+LWC v5 is a complete rewrite of the previous version of LWC: v4. This new version of LWC is designed to be the last major version of LWC that will break everything (even though you can convert). LWC works on **Bukkit, Spout, Forge, and Canary**. LWC will work with *Workbench*, the Official Minecraft API once released.
 
 ### Currently using LWC v4?
 
