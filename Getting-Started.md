@@ -82,6 +82,7 @@ And finally, entire permission groups (defined in your perms plugin) can be gran
 <center> ![](http://puu.sh/I53Z) -> ![](http://puu.sh/I549) </center>
 
 (You can combine both player and group additions in the same command!)
+
 (Note: Towny users can grant access to town residents by prepending town: to the town name. example: /cprivate town:Smithtown )
 
 ### ACL Admins
