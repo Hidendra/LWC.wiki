@@ -25,6 +25,7 @@ There's an additional prefix however. Writing a '-' infront of a User or Group r
 Example:<br />
 /lwc -m -g:Members -> This removes access to the chest for all Members.<br />
 /cmodify -User1 @someguy -> this removes access to the block for User1 and gives SomeGuy admin privileges.<br />
+/cmodify town:SomeTown -> this grants access to the block for all members of SomeTown. (note: Tested with Towny)
 
 **/cunlock**' - _Unlock a password-protected block._<br />
 Alias of: **/lwc -unlock** or **/lwc -u**<br />
