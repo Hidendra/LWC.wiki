@@ -39,8 +39,9 @@
 * ignoreLeftClick: (default: false) Whether or not to ignore left clicks on a protected block.
 * ignoreRightClick: (default: false) Whether or not to ignore right clicks on a protected block.
 * ignoreExplosions: (default: false) Whether or not to allow explosions to destroy protected blocks.
-* quiet: (default: false)
 * allowEntityBreakDoor: (default: false) Whether or not zombies can break down your doors. This is found later in the config but is part of protections.
+* quiet: (default: false)
+* denyHoppers: (default: true)
 * readonly-modify: (default: false)
 * readonly-remove: (default: false)
 
