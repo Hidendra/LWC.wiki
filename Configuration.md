@@ -41,8 +41,8 @@
 * ignoreExplosions: (default: false) Whether or not to allow explosions to destroy protected blocks.
 * quiet: (default: false)
 * allowEntityBreakDoor: (default: false) Whether or not zombies can break down your doors. This is found later in the config but is part of protections.
-* readonly-modify: ?
-* readonly-remove: ?
+* readonly-modify: (default: false)
+* readonly-remove: (default: false)
 
 ## blocks
 
