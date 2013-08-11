@@ -3,7 +3,7 @@
 ###This is the LWC configuration file. Be sure not to touch what you're not sure about, and make sure you use spaces, not tabs.
 
 ## core
-* locale: (default: en) Locale.
+* locale: (default: de) Locale.
 * cacheSize: (default: 10000)
 * precache: (default: -1)
 * showNotices: (default: true) Show notices.
