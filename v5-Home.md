@@ -13,7 +13,7 @@ LWC v5 is significantly different than v4 so it is highly recommended that you p
 
 ### Index
 
-* **[Installation](https://github.com/Hidendra/LWC/wiki/v5-Installation)**
+* **[[Installation|v5/Installation]]**
 * **[[Getting Started|v5/Getting Started]]**
 * **[[Permissions|v5/Permissions]]**
-* **[[Mixins (name TBD)|v5/Mixins]]** - Pluggable modules for LWC to enhance functionality not available by default
+* **[[Info on translating LWC|v5/Translations]]**
