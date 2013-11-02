@@ -16,7 +16,7 @@ Permissions in LWC v5 are handled by obeying each server mod's way of using Perm
 	
 		<tbody>
 			<tr>
-				<th> LWC.PROTECT </th>
+				<th> lwc.protect </th>
 				<td> lwc.protect </td>
 				<td> lwc.protect </td>
 				<td> Anyone </td>
@@ -24,7 +24,7 @@ Permissions in LWC v5 are handled by obeying each server mod's way of using Perm
 			</tr>
 			
 			<tr>
-				<th> LWC.ADMIN </th>
+				<th> lwc.admin </th>
 				<td> lwc.admin </td>
 				<td> lwc.admin </td>
 				<td> OP </td>
