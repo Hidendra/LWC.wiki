@@ -57,7 +57,7 @@ Or a private protection, which you own:
 
 You'll probably notice this has an 'Access Control List' (or ACL for short) under it. This is covered more in the next section.
 
-If you're an OP or have `lwc.admin`, you'll usually see something like this (the extra info is just incase! It's never all lthat useful in practice)
+If you're an OP or have `lwc.admin`, you'll usually see something like this (the extra info is just incase! It's never all that useful in practice)
 
 <center> ![](http://puu.sh/I4XZ) </center>
 
