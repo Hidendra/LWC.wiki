@@ -25,7 +25,14 @@
 			</ul>
 		</td>
 	</tr>
-
+	
+	<tr>
+		<td> lwc.deny </td>
+		<td>
+			Prevents players with this node from interacting with anything LWC can protect. For example, from opening or destroying protected and unprotected chests, furnaces, etc if protectable.
+		</td>
+	</tr>
+	
 	<tr>
 		<td> lwc.mod </td>
 		<td>
