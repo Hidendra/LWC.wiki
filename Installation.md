@@ -1,6 +1,6 @@
 Installing LWC is a very simple three-step process.
 
-* Download the [latest version](http://update.griefcraft.com/lwc/branch/stable/latest/LWC.jar)
+* Download the [latest version](http://ci.griefcraft.com/job/LWC/lastStableBuild/artifact/core/target/LWC.jar)
 * Place `LWC.jar` into your `plugins` folder
 * Restart your server
 
