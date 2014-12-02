@@ -1,4 +1,4 @@
-New builds are available to support the new doors & fence gates added in Minecraft 1.8 on [Jenkins](http://ci.griefcraft.com/job/LWC/). Use build [#925](http://ci.griefcraft.com/job/LWC/925/) or higher.
+New builds are available to support the new doors & fence gates added in Minecraft 1.8 on [Jenkins](http://ci.griefcraft.com/job/LWC/). Use build [#926](http://ci.griefcraft.com/job/LWC/926/) or higher.
 
 ## New doors & fence gates
 
@@ -57,7 +57,7 @@ Once you've added those to your config, restart the server and you will be able 
 
 ## Banners
 
-Banners are fully supported as of LWC build [#925](http://ci.griefcraft.com/job/LWC/925/)
+Banners are fully supported as of LWC build [#925](http://ci.griefcraft.com/job/LWC/]
 
 To protect banners, you can add these to your blocks config:
 
@@ -67,3 +67,16 @@ To protect banners, you can add these to your blocks config:
         wall_banner:
             enabled: true
 </pre>
+
+## Iron Trapdoors
+
+Banners are fully supported as of LWC build [#926](http://ci.griefcraft.com/job/LWC/)
+
+To protect iron trapdoors, you can add these to your blocks config:
+
+<pre>
+        iron_trapdoor:
+            enabled: true
+</pre>
+
+**Note:** As of the new version they are protected by default in new installs, so your config may already contain this.
