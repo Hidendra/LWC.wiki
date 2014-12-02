@@ -54,3 +54,16 @@ New builds are available to support the new doors & fence gates added in Minecra
 Notice the added `spruce_door` down to `dark_oak_door` and `spruce_fence_gate` to `dark_oak_fence_gate`.
 
 Once you've added those to your config, restart the server and you will be able to protect the new doors & fence gates!
+
+## Banners
+
+Banners are fully supported as of LWC build [#925](http://ci.griefcraft.com/job/LWC/925/)
+
+To protect banners, you can add these to your blocks config:
+
+<pre>
+        standing_banner:
+            enabled: true
+        wall_banner:
+            enabled: true
+</pre>
