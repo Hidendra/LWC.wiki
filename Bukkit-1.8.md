@@ -1,4 +1,4 @@
-New builds are available to support the new doors & fence gates added in Minecraft 1.8 on [Jenkins](http://ci.griefcraft.com/job/LWC/). Use build [#924](http://ci.griefcraft.com/job/LWC/924/) or higher.
+New builds are available to support the new doors & fence gates added in Minecraft 1.8 on [Jenkins](http://ci.griefcraft.com/job/LWC/). Use build [#925](http://ci.griefcraft.com/job/LWC/925/) or higher.
 
 ## New doors & fence gates
 
