@@ -1,8 +1,8 @@
 New builds are available to support the new doors & fence gates added in Minecraft 1.8 on [Jenkins](http://ci.griefcraft.com/job/LWC/). Use build [#924](http://ci.griefcraft.com/job/LWC/924/) or higher.
 
-## Config Updates
+## New doors & fence gates
 
-**You will not be able to protect the new doors & fence gates by default**. If you want them to be protectable, you must edit `plugins/LWC/core.yml` and add the new blocks to the `protections.blocks` section. For example:
+**You will not be able to protect the new doors & fence gates by default if you already have LWC installed**. If you want them to be protectable, you must edit `plugins/LWC/core.yml` and add the new blocks to the `protections.blocks` section. For example:
 
 <pre>
     blocks:
