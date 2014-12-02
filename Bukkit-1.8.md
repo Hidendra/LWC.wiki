@@ -1,8 +1,8 @@
-New builds are available to support the doors added in Minecraft 1.8 on [Jenkins](http://ci.griefcraft.com/job/LWC/). Use build [#922](http://ci.griefcraft.com/job/LWC/922/) or higher.
+New builds are available to support the new doors & fence gates added in Minecraft 1.8 on [Jenkins](http://ci.griefcraft.com/job/LWC/). Use build [#924](http://ci.griefcraft.com/job/LWC/924/) or higher.
 
 ## Config Updates
 
-**You will not be able to protect the new doors by default**. If you want them to be protectable, you must edit `plugins/LWC/core.yml` and add the new blocks to the `protections.blocks` section. For example:
+**You will not be able to protect the new doors & fence gates by default**. If you want them to be protectable, you must edit `plugins/LWC/core.yml` and add the new blocks to the `protections.blocks` section. For example:
 
 <pre>
     blocks:
@@ -36,11 +36,21 @@ New builds are available to support the doors added in Minecraft 1.8 on [Jenkins
             enabled: true
         fence_gate:
             enabled: true
+        spruce_fence_gate:
+            enabled: true 
+        birch_fence_gate:
+            enabled: true
+        jungle_fence_gate:
+            enabled: true
+        acacia_fence_gate:
+            enabled: true
+        dark_oak_fence_gate:
+            enabled: true
         trapped_chest:
             autoRegister: private
             enabled: true
 </pre>
 
-Notice the added `spruce_door` down to `dark_oak_door`.
+Notice the added `spruce_door` down to `dark_oak_door` and `spruce_fence_gate` to `dark_oak_fence_gate`.
 
-Once you've added those to your config, restart the server and you will be able to protect the new doors!
+Once you've added those to your config, restart the server and you will be able to protect the new doors & fence gates!
