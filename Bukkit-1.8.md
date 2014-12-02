@@ -1,4 +1,4 @@
-New builds are available to support the doors added in Minecraft 1.8 on [Jenkins](http://ci.griefcraft.com/job/LWC/). Use build [#921](http://ci.griefcraft.com/job/LWC/921/) or higher.
+New builds are available to support the doors added in Minecraft 1.8 on [Jenkins](http://ci.griefcraft.com/job/LWC/). Use build [#922](http://ci.griefcraft.com/job/LWC/922/) or higher.
 
 ## Config Updates
 
