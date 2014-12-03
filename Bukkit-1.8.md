@@ -57,7 +57,7 @@ Once you've added those to your config, restart the server and you will be able 
 
 ## Banners
 
-Banners are fully supported as of LWC build [#925](http://ci.griefcraft.com/job/LWC/]
+Banners are fully supported as of LWC build [#925](http://ci.griefcraft.com/job/LWC/)
 
 To protect banners, you can add these to your blocks config:
 
