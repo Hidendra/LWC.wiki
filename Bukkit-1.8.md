@@ -70,7 +70,7 @@ To protect banners, you can add these to your blocks config:
 
 ## Iron Trapdoors
 
-Banners are fully supported as of LWC build [#926](http://ci.griefcraft.com/job/LWC/)
+Iron Trapdoors are fully supported as of LWC build [#926](http://ci.griefcraft.com/job/LWC/)
 
 To protect iron trapdoors, you can add these to your blocks config:
 
