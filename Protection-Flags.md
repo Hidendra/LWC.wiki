@@ -10,7 +10,7 @@ There is no need to mess with any configuration to get these flags to work - the
 
 **Permission: `lwc.flag.magnet`**
 
-Chests and other blocks with inventories can become magnetized to allow them to suck in items from around them. This flag can be configured (and even disabled) by editing the file `plugins/LWC/magnet.yml`
+Chests and other blocks with inventories can become magnetized to allow them to suck in items from around them. This flag can be configured (and even disabled) by editing the file [`plugins/LWC/magnet.yml`](../../blob/master/core/src/main/resources/config/magnet.yml)
 
 <center> ![](http://puu.sh/IeVZ) -> ![](http://puu.sh/IeWj) </center>
 
@@ -45,6 +45,12 @@ This flag is intended for when server admins don't want to change doors to autom
 **Permission: `lwc.flag.allowexplosions`**
 
 Mainly a novelty flag, it allows explosions to explode the protection and remove it. Not very useful in practice, but it's there.
+
+### Hopper
+
+**Permission: `lwc.flag.hopper`**
+
+This flag sets the hopper behavior when they're built to insert/extract items from protected inventory blocks, such as chests. By default, hoppers CANNOT interact with protections to prevent griefing. The default setting is configurable from the config file: [`plugins/LWC/core.yml`](../../blob/master/core/src/main/resources/config/core.yml#L117)
 
 ### Exemption
 
