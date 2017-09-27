@@ -31,35 +31,35 @@ There are 3 protection types in LWC:
 
 Ok great, but how do I create a protection?
 
-<center> ![Easy!](http://puu.sh/I4BW.png) </center>
+<center> [[http://puu.sh/I4BW.png]] </center>
 
 Is what you would use for a basic private protection. Password protection is the same deal.
 
-<center> ![cpassword <password>](http://puu.sh/I4EJ.png) </center>
+<center> [[http://puu.sh/I4EJ.png]] </center>
 
 Now pay attention to what happens in the chat box once you hit enter:
 
-<center> ![](http://puu.sh/I4EQ.png) </center>
+<center> [[http://puu.sh/I4EQ.png]] </center>
 
 Hit your chest and you'll have a protection!
 
-<center> ![](http://puu.sh/I4Fx.png) </center>
+<center> [[http://puu.sh/I4Fx.png]] </center>
 
 ## Viewing protection info
 
 As a user or owner of a protection, you can use `/cinfo` on a protection which will let you view information on a protection. An example of this command is below.
 
-<center> ![](http://puu.sh/I4Wl.png) </center>
+<center> [[http://puu.sh/I4Wl.png]] </center>
 
 Or a private protection, which you own:
 
-<center> ![](http://puu.sh/I4Xb.png) </center>
+<center> [[http://puu.sh/I4Xb.png]] </center>
 
 You'll probably notice this has an 'Access Control List' (or ACL for short) under it. This is covered more in the next section.
 
 If you're an OP or have `lwc.admin`, you'll usually see something like this (the extra info is just incase! It's never all that useful in practice)
 
-<center> ![](http://puu.sh/I4XZ.png) </center>
+<center> [[http://puu.sh/I4XZ.png]] </center>
 
 ## Private protections - ACLs
 
@@ -67,19 +67,19 @@ Private protections can have various 'ACLs', or who exactly can access the prote
 
 You can add (and remove) ACLs from a protection both when creating it and after you create it. If you wanted to add your friends at the same time you used `/cprivate` you'd use something like: `/cprivate player1 player2 ..` and then hit your protection. You'll get something like:
 
-<center> ![](http://puu.sh/I51n.png) </center>
+<center> [[http://puu.sh/I51n.png]] </center>
 
 Adding ACLs afterwards is done with `/cmodify`
 
-<center> ![](http://puu.sh/I51T.png) -> ![](http://puu.sh/I521.png) </center>
+<center> [[http://puu.sh/I51T.png]] -> [[http://puu.sh/I521.png]] </center>
 
 Removing ACLs / players from a protection is as easy as prepending `-`
 
-<center> ![](http://puu.sh/I53i.png) -> ![](http://puu.sh/I53m.png) </center>
+<center> [[http://puu.sh/I53i.png]] -> [[http://puu.sh/I53m.png]] </center>
 
 And finally, entire permission groups (defined in your perms plugin) can be granted to a protection by prepending g:
 
-<center> ![](http://puu.sh/I53Z.png) -> ![](http://puu.sh/I549.png) </center>
+<center> [[http://puu.sh/I53Z.png]] -> [[http://puu.sh/I549.png]] </center>
 
 (You can combine both player and group additions in the same command!)
 
@@ -91,15 +91,15 @@ You can grant an ACL entity (a player or group) "admin" access to the protection
 
 This is done by prepending `@`
 
-<center> ![](http://puu.sh/I55Q.png) -> ![](http://puu.sh/I55z.png) </center>
+<center> [[http://puu.sh/I55Q.png]] -> [[http://puu.sh/I55z.png]] </center>
 
 Additionally, admins will show up in `/cinfo` as an admin.
 
-<center> ![](http://puu.sh/I56l.png) </center>
+<center> [[http://puu.sh/I56l.png]] </center>
 
 Finally, they can be removed just like any other group/player by prepending `-`
 
-<center> ![](http://puu.sh/I56H.png) -> ![](http://puu.sh/I56V.png) </center>
+<center> [[http://puu.sh/I56H.png]] -> [[http://puu.sh/I56V.png]] </center>
 
 # Further reading
 
