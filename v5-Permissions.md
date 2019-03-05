@@ -13,7 +13,6 @@ Permissions in LWC v5 are handled by obeying each server mod's way of using Perm
 				<th> Canary </th>
 			</tr>
 		</thead>
-	
 		<tbody>
 			<tr>
 				<th> lwc.protect </th>
@@ -22,7 +21,6 @@ Permissions in LWC v5 are handled by obeying each server mod's way of using Perm
 				<td> Anyone </td>
 				<td> /lwc </td>
 			</tr>
-			
 			<tr>
 				<th> lwc.admin </th>
 				<td> lwc.admin </td>
