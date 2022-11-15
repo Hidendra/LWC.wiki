@@ -1,1 +1,1 @@
-be nice everyone
+Be nice everyone.
